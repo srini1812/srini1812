@@ -45,7 +45,7 @@ A proofreader for DOCX, TXT and Markdown files that keeps the original formattin
 - React 19 and TypeScript frontend with Copilot, Assistant and Autopilot modes
 - Supabase Auth with row-level security, shipped as a single Docker image with GitHub Actions CI
 
-`FastAPI` `React` `TypeScript` `Ollama` `Supabase` `Docker`
+`FastAPI` `React` `TypeScript` `Ollama` `Supabase` `Docker` · [Showcase](https://github.com/srini1812/ProofDrop-showcase) · [Concept demo](https://proofdrop-app.vercel.app)
 
 ### 📱 Notiflow: Privacy-First SMS and Notification Analytics
 An Android app that reads spending information from SMS and notifications on the device itself.
@@ -53,7 +53,12 @@ An Android app that reads spending information from SMS and notifications on the
 - Encrypted storage (SQLCipher, Android Keystore, AES-256-GCM); message text never leaves the phone
 - Signed APKs built through GitHub Actions, with in-app updates
 
-`Android` `SQLCipher` `Supabase` `React` `Vite`
+`Android` `SQLCipher` `Supabase` `React` `Vite` · [Showcase](https://github.com/srini1812/Notiflow-showcase)
+
+### ⚖️ Thelivu: Plain-Language Legal Help
+Explains Indian legal documents in English, Tamil or Hindi, flags risky clauses and cites the law behind its answers.
+
+`React` `TypeScript` `FastAPI` `LangGraph` `Supabase` · [Showcase](https://github.com/srini1812/Thelivu-showcase) · [Live demo](https://thelivu-h58r.vercel.app)
 
 ### 🎓 AI Educational Platform
 Semantic skill matching using embeddings and ChromaDB in a RAG architecture.
@@ -74,7 +79,7 @@ A Deep Q-Network agent that learns Buy, Hold and Sell decisions in a custom trad
 ### 🚗 Real-time Driver Safety System
 Monitors a driver for drowsiness in real time.
 
-`VGG16` `OpenCV`
+`VGG16` `OpenCV` · [View code](https://github.com/srini1812/Drowsiness---Driver---Detection)
 
 ### 📄 Text Document Analyzer
 Corrects grammar in documents while preserving their formatting.
