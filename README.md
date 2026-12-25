@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=180&section=header&text=Srinivas%20K%20M&fontSize=46&fontColor=ffffff&desc=AI%20Engineer%20%C2%B7%20LLM%20and%20GenAI%20Applications&descAlignY=62" width="100%" alt="Srinivas K M, AI Engineer">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=180&section=header&text=Srinivas%20K%20M&fontSize=46&fontColor=ffffff&desc=AI%20Engineer%20%C2%B7%20LLM%20and%20GenAI%20Applications&fontAlignY=34&descAlignY=60" width="100%" alt="Srinivas K M, AI Engineer">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/srinivas-k-m)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:1812srini@gmail.com)
